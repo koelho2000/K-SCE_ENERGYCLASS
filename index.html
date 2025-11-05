@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Classe Energética</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Classe Energética</h1>
+        <div class="result-container">
+            <h2>Classe Energética</h2>
+            <div class="energy-class-box">
+                <span id="energy-class">A+</span>
+            </div>
+        </div>
+        <div class="form-container">
+            <div class="section">
+                <h3>Localização e Data de Construção</h3>
+                <div class="slider-container">
+                    <label for="building-type">Tipo de Edifício</label>
+                    <select id="building-type">
+                        <option value="predio">Prédio</option>
+                        <option value="moradia">Moradia</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="typology">Tipologia</label>
+                    <input type="range" id="typology" min="1" max="6" value="3">
+                    <span class="slider-value" id="typology-value">T3</span>
+                </div>
+                <div class="slider-container">
+                    <label for="construction-year">Ano de Construção</label>
+                    <input type="range" id="construction-year" min="1950" max="2024" value="1990">
+                    <span class="slider-value" id="construction-year-value">1990</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Envolvente Térmica</h3>
+                <div class="slider-container">
+                    <label for="upper-floor">Piso Superior</label>
+                    <select id="upper-floor">
+                        <option value="outras">Outras Habitações</option>
+                        <option value="cobertura">Cobertura/Telhado</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="roof-insulation">Isolamento do Telhado</label>
+                    <select id="roof-insulation">
+                        <option value="nenhum">Sem Isolamento</option>
+                        <option value="ate4">Até 4cm</option>
+                        <option value="mais4">Mais de 4cm</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="lower-floor">Piso Inferior</label>
+                    <select id="lower-floor">
+                        <option value="outras">Outras Habitações</option>
+                        <option value="terreo">Piso Térreo</option>
+                        <option value="garagem">Garagem/Cave</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="exposed-facades">Fachadas Expostas</label>
+                    <input type="range" id="exposed-facades" min="1" max="4" value="2">
+                    <span class="slider-value" id="exposed-facades-value">2</span>
+                </div>
+                <div class="slider-container">
+                    <label for="window-frames">Caixilho das Janelas</label>
+                    <select id="window-frames">
+                        <option value="aluminio">Alumínio</option>
+                        <option value="madeira">Madeira</option>
+                        <option value="pvc">PVC</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="window-glass">Vidro das Janelas</label>
+                    <select id="window-glass">
+                        <option value="simples">Vidro Simples</option>
+                        <option value="duplo">Vidro Duplo</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="solar-protection">Proteção Solar</label>
+                    <select id="solar-protection">
+                        <option value="nenhuma">Nenhuma</option>
+                        <option value="estore">Estore Exterior</option>
+                        <option value="cortina">Cortina Interior</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Sistemas Técnicos</h3>
+                <div class="slider-container">
+                    <label for="water-heating">Aquecimento de Águas Sanitárias</label>
+                    <select id="water-heating">
+                        <option value="esquentador">Esquentador a Gás</option>
+                        <option value="caldeira">Caldeira a Gás</option>
+                        <option value="termoacumulador">Termoacumulador Elétrico</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="heating">Aquecimento Ambiente</label>
+                    <select id="heating">
+                        <option value="nenhum">Nenhuma</option>
+                        <option value="caldeira">Caldeira a Gás/Gasóleo</option>
+                        <option value="ar-condicionado">Ar Condicionado</option>
+                        <option value="bomba-calor">Bomba de Calor</option>
+                    </select>
+                </div>
+                <div class="slider-container">
+                    <label for="cooling">Arrefecimento Ambiente</label>
+                    <select id="cooling">
+                        <option value="nenhum">Nenhum</option>
+                        <option value="ar-condicionado">Ar Condicionado</option>
+                        <option value="bomba-calor">Bomba de Calor</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Sistemas Renováveis</h3>
+                <div class="slider-container">
+                    <label for="renewable-energy">Fontes de Energia Renovável</label>
+                    <select id="renewable-energy">
+                        <option value="nenhuma">Nenhuma</option>
+                        <option value="paineis-solares">Painéis Solares</option>
+                        <option value="fotovoltaicos">Painéis Fotovoltaicos</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Iluminação</h3>
+                <div class="slider-container">
+                    <label for="lighting">Tipo de Iluminação</label>
+                    <select id="lighting">
+                        <option value="incandescente">Incandescente</option>
+                        <option value="fluorescente">Fluorescente</option>
+                        <option value="led">LED</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Ventilação</h3>
+                <div class="slider-container">
+                    <label for="ventilation">Tipo de Ventilação</label>
+                    <select id="ventilation">
+                        <option value="natural">Natural</option>
+                        <option value="mecanica">Mecânica</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Equipamentos</h3>
+                <div class="slider-container">
+                    <label for="equipment">Eficiência dos Equipamentos</label>
+                    <select id="equipment">
+                        <option value="standard">Standard</option>
+                        <option value="eficiente">Eficiente</option>
+                    </select>
+                </div>
+            </div>
+            <div class="section">
+                <h3>Perfis Horários</h3>
+                <div class="slider-container">
+                    <label for="hourly-profiles">Perfis Horários de Utilização</label>
+                    <select id="hourly-profiles">
+                        <option value="padrao">Padrão</option>
+                        <option value="otimizado">Otimizado</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+    "building-type": {
+        "predio": 10,
+        "moradia": 5
+    },
+    "construction-year": {
+        "1950-1960": 2,
+        "1961-1990": 5,
+        "1991-2010": 8,
+        "2011-2024": 10
+    },
+    "upper-floor": {
+        "outras": 5,
+        "cobertura": 10
+    },
+    "roof-insulation": {
+        "nenhum": 0,
+        "ate4": 5,
+        "mais4": 10
+    },
+    "lower-floor": {
+        "outras": 5,
+        "terreo": 10,
+        "garagem": 0
+    },
+    "window-frames": {
+        "aluminio": 2,
+        "madeira": 5,
+        "pvc": 10
+    },
+    "window-glass": {
+        "simples": 2,
+        "duplo": 10
+    },
+    "solar-protection": {
+        "nenhuma": 0,
+        "estore": 8,
+        "cortina": 4
+    },
+    "water-heating": {
+        "esquentador": 5,
+        "caldeira": 7,
+        "termoacumulador": 2
+    },
+    "heating": {
+        "nenhum": 0,
+        "caldeira": 5,
+        "ar-condicionado": 8,
+        "bomba-calor": 10
+    },
+    "cooling": {
+        "nenhum": 0,
+        "ar-condicionado": 8,
+        "bomba-calor": 10
+    },
+    "renewable-energy": {
+        "nenhuma": 0,
+        "paineis-solares": 15,
+        "fotovoltaicos": 20
+    },
+    "lighting": {
+        "incandescente": 2,
+        "fluorescente": 5,
+        "led": 10
+    },
+    "ventilation": {
+        "natural": 5,
+        "mecanica": 10
+    },
+    "equipment": {
+        "standard": 5,
+        "eficiente": 10
+    },
+    "hourly-profiles": {
+        "padrao": 5,
+        "otimizado": 10
+    }
+}
